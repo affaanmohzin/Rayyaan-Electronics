@@ -1,2 +1,4 @@
 *.php linguist-language=PHP
 *.html linguist-language=PHP
+*.css linguist-detectable=false
+*.js linguist-detectable=false
